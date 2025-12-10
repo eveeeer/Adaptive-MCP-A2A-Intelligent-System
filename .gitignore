@@ -1,0 +1,7 @@
+# Ignore model weights
+model/
+bge_cache/
+*.safetensors
+*.bin
+*.pt
+*.json
